@@ -1,0 +1,25 @@
+{
+  "realmId": "574d522c-26b",
+  "name": "Varshith",
+  "loader": "fabric",
+  "mcVersion": "1.21.1",
+  "ramMb": 4096,
+  "difficulty": "normal",
+  "maxPlayers": 10,
+  "motd": "Welcome to My Server",
+  "onlineMode": false,
+  "autoModpackEnabled": false,
+  "geminiEnabled": true,
+  "mods": [],
+  "resourcePacks": [],
+  "activeHost": {
+    "username": "zondertron",
+    "address": "lotion-reminders.tun.ply.gg",
+    "startedAt": "2026-12-26T11:57:13.553Z",
+    "heartbeatAt": "2026-12-26T11:57:13.553Z"
+  },
+  "latestWorldTag": null,
+  "latestWorldUpdatedAt": null,
+  "latestWorldBy": null,
+  "updatedAt": "2026-12-26T11:57:13.553Z"
+}
