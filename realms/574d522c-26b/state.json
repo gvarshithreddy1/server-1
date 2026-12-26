@@ -12,9 +12,14 @@
   "geminiEnabled": true,
   "mods": [],
   "resourcePacks": [],
-  "activeHost": null,
+  "activeHost": {
+    "username": "zondertron",
+    "address": "lotion-reminders.tun.ply.gg",
+    "startedAt": "2026-12-26T12:45:34.256Z",
+    "heartbeatAt": "2026-12-26T12:45:34.256Z"
+  },
   "latestWorldTag": null,
   "latestWorldUpdatedAt": null,
   "latestWorldBy": null,
-  "updatedAt": "2026-12-26T12:30:15.760Z"
+  "updatedAt": "2026-12-26T12:45:34.256Z"
 }
